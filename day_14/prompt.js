@@ -23,7 +23,7 @@
 // let isAllowed = isAdult(n)                         //call-function
 // alert(isAllowed);                               //output-display
 
-//---------BMI-------//
+// ---------BMI-------//
 // function calculateBMI(weight, height) {
 //     let bmi = weight / (height * height);
 //     return bmi;
@@ -31,7 +31,7 @@
 
 // let result = calculateBMI(70, 1.75);
 // console.log(result); 
-// //console.log(bmi); 
+// console.log(bmi); 
 
 //-------grade-checker------//
 // function gradeFromMarks(marks){

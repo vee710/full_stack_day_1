@@ -5,7 +5,7 @@
 // console.log(calculate(5,2));
 
 
-//
+
 // function calculateMax(arr){
 //     if(!Array.isArray(arr)==false){
 //     console.log("this is not an array");
@@ -24,8 +24,8 @@
 //         }
 //         i++;
 //     }
-//     //maxV is declared inside the function, so it is not accessible outside the function.
-//     //  Hence, we cannot log it outside the function.
+// //     //maxV is declared inside the function, so it is not accessible outside the function.
+// //     //  Hence, we cannot log it outside the function.
 //     // maxV = Math.max(arr[i],maxV);
 //     return maxV;    
 // }

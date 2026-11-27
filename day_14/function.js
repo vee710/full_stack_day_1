@@ -1,4 +1,4 @@
-//function declaration 
+// function declaration 
 // function greet(userName) {
     
 //     console.log(`Hello,${userName}!`);
@@ -22,29 +22,29 @@
 
 //----------------------------------------------//
 
-function sum(a, b) {
-return a + b;
-}
-let answer = sum(2, 3);
-console.log(answer);
-console.log(sum(10, 20) * 2);
+// function sum(a, b) {
+// return a + b;
+// }
+// let answer = sum(2, 3);
+// console.log(answer);
+// console.log(sum(10, 20) * 2);
 
-//-------------------------------------------//
+// //-------------------------------------------//
 
-function check() {
-return "done";
-console.log("Will this print?");
-}
-console.log(check());
+// function check() {
+// return "done";
+// console.log("Will this print?");
+// }
+// console.log(check());
 
-//----------------------------------------------//
+// //----------------------------------------------//
 
 
-function greet (name = "vee", city= "delhi") {
-    console.log(`${name} lives in ${city}`);
-}
-greet();
-greet("ajay");
-greet(undefined,"pune");
-greet ("ajay","jaipur");
+// function greet (name = "vee", city= "delhi") {
+//     console.log(`${name} lives in ${city}`);
+// }
+// greet();
+// greet("ajay");
+// greet(undefined,"pune");
+// greet ("ajay","jaipur");
 

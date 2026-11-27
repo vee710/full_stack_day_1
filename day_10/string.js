@@ -1,9 +1,9 @@
-//let firstname = "vee";
-//let lastname = "kumar";
-//console.log(firstname + lastname);
+// let firstname = "vee";
+// let lastname = "kumar";
+// console.log(firstname + lastname);
 
-//console.log(firstname + " " + lastname);
-//console.log(firstname, lastname);
+// console.log(firstname + " " + lastname);
+// console.log(firstname, lastname);
 
 
 const msg = " Total ";
